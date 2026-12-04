@@ -1,0 +1,16 @@
+{
+  "name": "fullcast",
+  "owner": {
+    "name": "Fullcast"
+  },
+  "metadata": {
+    "description": "Skills for working in Fullcast through the Fullcast MCP connector."
+  },
+  "plugins": [
+    {
+      "name": "fullcast-mcp-skills",
+      "source": "./plugins/fullcast-mcp-skills",
+      "description": "Skills that teach Claude how to work in Fullcast through the Fullcast MCP connector: comp plan design and build, pay adjustments, and report migration."
+    }
+  ]
+}

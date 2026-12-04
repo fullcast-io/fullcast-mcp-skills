@@ -1,0 +1,9 @@
+{
+  "name": "fullcast-mcp-skills",
+  "version": "1.0.0",
+  "description": "Skills that teach Claude how to work in Fullcast through the Fullcast MCP connector: comp plan design and build, pay adjustments, and report migration.",
+  "author": { "name": "Fullcast" },
+  "homepage": "https://github.com/fullcast-io/fullcast-mcp-skills",
+  "repository": "https://github.com/fullcast-io/fullcast-mcp-skills",
+  "keywords": ["fullcast", "mcp", "compensation", "commissions", "reporting"]
+}
